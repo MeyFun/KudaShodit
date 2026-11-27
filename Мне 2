@@ -20,3 +20,42 @@
     text-align: center;
     margin: 20px 0;
 }
+
+
+
+.event-tags {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.tag {
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+/* Цвета меток */
+.tag-culture {
+  background: #4a3a1c;
+  color: #f5c46b;
+}
+
+.tag-quiz {
+  background: #4a1c2c;
+  color: #f58f60;
+}
+
+.tag-active {
+  background: #26334d;
+  color: #9ec0ff;
+}
+
+.tag-music {
+  background: #2d2434;
+  color: #9ec0ff;
+}
+
+.price-free {
+  color: #f5a623;
+}
