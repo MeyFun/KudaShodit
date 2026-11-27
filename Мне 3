@@ -1,0 +1,25 @@
+const passwordInput = document.querySelector('input[name="password"]');
+const eyeButton = document.querySelector('.eye-btn');
+const bars = document.querySelectorAll('.bar');
+
+// 1) глазок
+eyeButton.addEventListener('click', function () {
+    if (passwordInput.type === 'password') {
+        passwordInput.type = 'text';
+        eyeButton.textContent = 'visibility';
+    } else {
+        passwordInput.type = 'password';
+        eyeButton.textContent = 'visibility_off';
+    }
+});
+
+// 2) полоски надёжности
+passwordInput.addEventListener('input', function () {
+    bars.forEach(function (bar, index) {
+        if (passwordInput.value.length >= 8 && index < 3) {
+            bar.classList.add('bar-medium');
+        } else {
+            bar.classList.remove('bar-medium');
+        }
+    });
+});
