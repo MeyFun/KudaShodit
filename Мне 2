@@ -1,0 +1,22 @@
+<div class="socials">
+    <button class="btn social-btn">ВКонтакте</button>
+    <button class="btn social-btn">Telegram</button>
+</div>
+
+<div class="auth-switch">
+    <a href="../login/login.html" class="link">Войти</a>
+</div>
+
+
+
+
+.socials {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.auth-switch {
+    text-align: center;
+    margin: 20px 0;
+}
