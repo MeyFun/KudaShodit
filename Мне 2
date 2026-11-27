@@ -59,3 +59,43 @@
 .price-free {
   color: #f5a623;
 }
+
+
+
+
+
+
+
+
+
+
+const events = document.querySelectorAll('.event');
+const filterButtons = document.querySelectorAll('.filter-btn');
+const foundCount = document.querySelector('.found-count');
+
+filterButtons.forEach(function(button) {
+    button.addEventListener('click', function() {
+        const filter = button.dataset.filter;
+
+        // 1) Переключаем активную кнопку
+        filterButtons.forEach(function(btn) {
+            btn.classList.remove('btn-accent');
+        });
+
+        button.classList.add('btn-accent');
+
+        // 2) Фильтруем события и считаем видимые
+        let count = 0;
+
+        events.forEach(function(event) {
+            if (filter === 'all' || event.dataset.type.includes(filter)) {
+                event.classList.remove('hide');
+                count++;
+            } else {
+                event.classList.add('hide');
+            }
+        });
+
+        foundCount.textContent = count + ' найдено';
+    });
+});
