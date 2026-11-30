@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация — Куда сходить</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0">
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+<div class="app">
+
+    <header class="header-back">
+        <a href="../login/login.html"><div class="icon">arrow_back</div></a>
+        Регистрация
+    </header>
+
+    <section class="card">
+        <div class="promo-label"><div class="icon icon-medium">local_fire_department</div> Омск на связи</div>
+        <h1 class="auth-title welcome-title">Добро пожаловать в КУДА_СХОДИТЬ</h1>
+        <p class="muted">Создайте профиль, чтобы сохранять мероприятия Омска, видеть планы друзей и получать еженедельные подборки.</p>
+    </section>
+
+    <form class="register-form" action="../profile/profile.html">
+        <div class="field">
+            <label class="field-label">Ваше имя *</label>
+            <div class="input">
+                <div class="icon">person</div>
+                <input name="name" type="text" placeholder="Например, Алексей">
+            </div>
+        </div>
+        <div class="field">
+            <label class="field-label">Телефон (+7) *</label>
+            <div class="input">
+                <div class="icon">call</div>
+                <input name="phone" type="tel" placeholder="+7 (999) 000-00-00">
+            </div>
+        </div>
+        <div class="field">
+            <label class="field-label">Email *</label>
+            <div class="input">
+                <div class="icon">mail</div>
+                <input name="email" type="email" placeholder="omsk.afisha@example.ru">
+            </div>
+        </div>
+        <div class="field">
+            <label class="field-label">Пароль * <small class="muted strength-text">Надежность</small></label>
+            <div class="input">
+                <div class="icon">lock</div>
+                <input name="password" type="password" placeholder="Минимум 8 знаков">
+                <div class="icon eye-btn">visibility_off</div>
+            </div>
+
+            <div class="strength">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+        <div class="field">
+            <label class="field-label">Район города</label>
+            <div class="input">
+                <div class="icon">location_city</div>
+                <input name="district" type="text" placeholder="Например, Центральный">
+            </div>
+        </div>
+
+        <label class="checkbox">
+            <input name="agree" type="checkbox">
+            <p>Я соглашаюсь с <b class="link">условиями использования сервиса</b> и обработкой данных</p>
+        </label>
+
+        <p class="error hide"></p>
+        <button type="submit" class="btn btn-accent btn-big">Создать аккаунт <div class="icon">arrow_forward</div></button>
+    </form>
+
+    <div class="divider"><div class="line"></div>или зарегистрируйтесь через<div class="line"></div></div>
+    <div class="socials">
+        <button class="btn social-btn">ВКонтакте</button>
+        <button class="btn social-btn">Telegram</button>
+    </div>
+
+    <p class="auth-switch">
+        Уже зарегистрированы? <a href="../login/login.html" class="link">Войти</a>
+    </p>
+
+</div>
+
+<script src="register.js"></script>
+</body>
+</html>

@@ -1,0 +1,230 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Manrope", Arial, sans-serif;
+    background: #111114;
+    color: #f2f2f2;
+    font-size: 14px;
+}
+
+a {
+    color: #f2f2f2;
+    text-decoration: none;
+}
+
+button,
+input {
+    font-family: "Manrope", Arial, sans-serif;
+    font-size: 14px;
+    color: #f2f2f2;
+}
+
+.icon {
+    display: inline-block;
+    font-family: "Material Symbols Rounded";
+    font-size: 20px;
+    line-height: 1;
+    vertical-align: middle;
+}
+
+.app {
+    max-width: 430px;
+    margin: 0 auto;
+    background: #111114;
+    padding: 0 16px 16px;
+}
+
+.header-back {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 14px 0;
+}
+
+.card {
+    background: #1c1c20;
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 14px;
+}
+
+.link {
+    color: #f5a623;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.muted {
+    color: #9a9aa2;
+    font-size: 13px;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border: none;
+    border-radius: 999px;
+    padding: 8px 18px;
+    background: #26262b;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-accent {
+    background: #f5a623;
+    color: #1a1a1a;
+}
+
+.btn-big {
+    width: 100%;
+    padding: 15px;
+    font-size: 17px;
+    border-radius: 14px;
+}
+
+.promo-label {
+    color: #f5a623;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.auth-title {
+    font-size: 26px;
+    margin: 14px 0 8px;
+}
+
+.field {
+    margin-bottom: 16px;
+}
+
+.field-label {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #26262b;
+    border-radius: 12px;
+    padding: 0 14px;
+}
+
+.input .icon {
+    color: #9a9aa2;
+}
+
+.input input {
+    flex: 1;
+    background: #26262b;
+    border: none;
+    outline: none;
+    padding: 14px 0;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0 14px;
+    color: #9a9aa2;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.line {
+    flex: 1;
+    height: 1px;
+    background: #2e2e34;
+}
+
+.socials {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.socials .btn {
+    border-radius: 12px;
+    padding: 14px;
+}
+
+.auth-switch {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.checkbox {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    margin-bottom: 16px;
+    font-size: 13px;
+    color: #9a9aa2;
+}
+
+.checkbox input {
+    width: 20px;
+    height: 20px;
+}
+
+.icon-medium {
+    font-size: 16px;
+}
+
+.welcome-title {
+    font-size: 21px;
+    margin: 8px 0;
+}
+
+.hide {
+    display: none;
+}
+
+.error {
+    color: #ff6b6b;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.eye-btn {
+    cursor: pointer;
+}
+
+.strength {
+    display: flex;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.bar {
+    flex: 1;
+    height: 4px;
+    border-radius: 999px;
+    background: #2e2e34;
+}
+
+.bar-weak {
+    background: #ff6b6b;
+}
+
+.bar-medium {
+    background: #f5a623;
+}
+
+.bar-strong {
+    background: #4caf50;
+}

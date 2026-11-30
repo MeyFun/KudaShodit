@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Куда сходить — Афиша Омска</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0">
+    <link rel="stylesheet" href="afisha.css">
+</head>
+<body>
+<div class="app">
+    <header class="header">
+        <a href="../afisha/afisha.html" class="logo">
+            <div class="logo-icon"><div class="icon">local_activity</div></div>
+            <div>
+                <b class="logo-title">КУДА_СХОДИТЬ</b><br>
+                <small class="logo-city"><div class="icon icon-small">location_on</div> ОМСК</small>
+            </div>
+        </a>
+        <div class="header-actions">
+            <button class="round-btn search-btn"><div class="icon">search</div></button>
+            <a href="../profile/profile.html" class="avatar-small">А</a>
+        </div>
+    </header>
+
+    <input class="search-input hide" type="text" placeholder="Найти событие или место">
+
+    <div class="page-title">
+        <div>
+            <h1>Куда сходить</h1>
+            <p class="muted"><b class="link">ОМСК</b> · эти выходные</p>
+        </div>
+        <b class="badge-live"><div class="dot"></div>LIVE</b>
+    </div>
+
+    <div class="filters">
+        <button class="btn btn-accent filter-btn" data-filter="all">Все</button>
+        <button class="btn filter-btn" data-filter="free">Бесплатно · 0 ₽</button>
+        <button class="btn filter-btn" data-filter="near">Рядом</button>
+        <button class="btn filter-btn" data-filter="kino">Кино</button>
+        <button class="btn filter-btn" data-filter="quiz">Квизы</button>
+        <button class="btn filter-btn" data-filter="music">Музыка</button>
+    </div>
+
+    <section class="card promo">
+        <div class="promo-label"><div class="icon icon-medium">verified</div> Подборка выходных</div>
+        <h2>12 локаций без билетов в центре</h2>
+        <p class="muted">Любинский проспект, набережная Тухачевского и скейт-парк на Зелёном острове</p>
+        <div class="promo-footer">
+            <p>Обновлено сегодня, 14:20</p>
+            <a href="#" class="link guide-link">Смотреть гид ›</a>
+        </div>
+    </section>
+
+    <h2 class="section-title">
+        <b><div class="icon">local_fire_department</div>Главные события</b>
+        <small class="muted found-count">5 найдено</small>
+    </h2>
+
+    <article class="card event" data-id="kino" data-type="free near kino">
+        <div class="event-date">СБ<small>24 мая</small></div>
+        <div class="event-body">
+            <div class="event-tags"><b class="tag tag-culture">Культура</b> <b class="price-free">0 ₽</b> <small class="muted">бесплатно</small></div>
+            <h3>Кинопоказ в сквере им. Дзержинского</h3>
+            <div class="event-meta">
+                <div><div class="icon">schedule</div> 18:00</div>
+                <div><div class="icon">location_on</div> Центр · Сквер</div>
+            </div>
+            <div class="event-footer">
+                <p>Осталось 19 билетов</p>
+                <div class="actions">
+                    <button class="round-btn share-btn"><div class="icon">share</div></button>
+                    <button class="btn btn-accent go-btn">Иду</button>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <article class="card event" data-id="quiz" data-type="near quiz">
+        <div class="event-date">СБ<small>24 мая</small></div>
+        <div class="event-body">
+            <div class="event-tags"><b class="tag tag-quiz">Квизы &amp; Настолки</b> 300 ₽</div>
+            <h3>Квиз в кафе «Одно Вино / Coffee Rooms»</h3>
+            <div class="event-meta">
+                <div><div class="icon">schedule</div> 19:00</div>
+                <div><div class="icon">location_on</div> ул. Ленина, 13</div>
+            </div>
+            <div class="event-footer">
+                <div><div class="icon">group</div> Команды 2-6 чел</div>
+                <div class="actions">
+                    <button class="round-btn share-btn"><div class="icon">share</div></button>
+                    <button class="btn go-btn">Иду</button>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <article class="card event" data-id="fifa" data-type="free near">
+        <div class="event-date">ВС<small>25 мая</small></div>
+        <div class="event-body">
+            <div class="event-tags"><b class="tag tag-active">Активности</b> <b class="price-free">0 ₽</b> <small class="muted">свободный</small></div>
+            <h3>Турнир FIFA &amp; настольный теннис</h3>
+            <p class="muted">Молодежное пространство «Дача Онегина»</p>
+            <div class="event-meta">
+                <div><div class="icon">schedule</div> 12:00</div>
+                <div><div class="icon">location_on</div> Библиотека Пушкина</div>
+            </div>
+            <div class="event-footer">
+                <b class="link"><div class="icon">sports_esports</div> Регистрация открыта</b>
+                <div class="actions">
+                    <button class="round-btn share-btn"><div class="icon">share</div></button>
+                    <button class="btn btn-accent go-btn">Иду</button>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <article class="card event" data-id="indie" data-type="music">
+        <div class="event-date">ВС<small>25 мая</small></div>
+        <div class="event-body">
+            <div class="event-tags"><b class="tag tag-music">Музыка</b> 800 ₽</div>
+            <h3>Инди-концерт омских резидентов</h3>
+            <div class="event-meta">
+                <div><div class="icon">schedule</div> 20:00</div>
+                <div><div class="icon">location_on</div> Ленинградская площадь</div>
+            </div>
+            <div class="event-footer">
+                <p>Осталось 14 билетов</p>
+                <div class="actions">
+                    <button class="round-btn share-btn"><div class="icon">share</div></button>
+                    <button class="btn go-btn">Иду</button>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <article class="card event" data-id="walk" data-type="free near">
+        <div class="event-date">СБ<small>24 мая</small></div>
+        <div class="event-body">
+            <div class="event-tags"><b class="tag tag-culture">Город</b> <b class="price-free">0 ₽</b> <small class="muted">free walk</small></div>
+            <h3>Тайные дворики Любинского</h3>
+            <div class="event-meta">
+                <div><div class="icon">schedule</div> 15:00</div>
+                <div><div class="icon">location_on</div> Старт у памятника Любе</div>
+            </div>
+            <div class="event-footer">
+                <div><div class="icon">directions_walk</div> Пешком · 1.5 часа</div>
+                <div class="actions">
+                    <button class="round-btn share-btn"><div class="icon">share</div></button>
+                    <button class="btn btn-accent go-btn">Иду</button>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <p class="muted empty-text hide">Ничего не найдено. Попробуй другой фильтр.</p>
+
+    <section class="card">
+        <h2 class="section-title suggest-title">
+            Знаешь классное место?
+            <div class="icon">add_location_alt</div>
+        </h2>
+        <p class="muted">Добавь бесплатный квартирник, встречу или лекцию в Омске в ленту за 1 минуту.</p>
+        <button class="btn btn-big suggest-btn open-suggest">Предложить событие</button>
+    </section>
+
+</div>
+
+<nav class="bottom-nav">
+    <a href="../afisha/afisha.html" class="active"><div class="icon">event_available</div>Афиша</a>
+    <a href="../profile/profile.html"><div class="icon">person</div>Профиль</a>
+</nav>
+
+<dialog class="modal guide-modal">
+    <h2>12 мест без билетов</h2>
+    <ul class="guide-list">
+        <li>Любинский проспект</li>
+        <li>Набережная Тухачевского</li>
+        <li>Скейт-парк на Зелёном острове</li>
+        <li>Сквер им. Дзержинского</li>
+        <li>Театральная площадь</li>
+        <li>Парк 30-летия ВЛКСМ</li>
+    </ul>
+    <button class="btn btn-accent btn-big close-modal">Понятно</button>
+</dialog>
+
+<dialog class="modal suggest-modal">
+    <h2>Предложить событие</h2>
+    <form class="suggest-form">
+        <input class="modal-input" name="title" type="text" placeholder="Название события">
+        <input class="modal-input" name="place" type="text" placeholder="Где проходит">
+        <input class="modal-input" name="date" type="text" placeholder="Когда, например 24 мая, 18:00">
+        <p class="error hide">Заполни все поля</p>
+        <button type="submit" class="btn btn-accent btn-big">Отправить</button>
+    </form>
+    <p class="thanks hide">Спасибо! Мы проверим событие и добавим его в ленту.</p>
+    <button class="btn btn-big close-modal">Закрыть</button>
+</dialog>
+
+<div class="toast hide">Ссылка скопирована</div>
+
+<script src="afisha.js"></script>
+</body>
+</html>

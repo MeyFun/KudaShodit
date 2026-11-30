@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль — Куда сходить</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0">
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+<div class="app">
+
+    <header class="header">
+        <a href="../afisha/afisha.html" class="logo">
+            <div class="logo-icon"><div class="icon">local_activity</div></div>
+            <div>
+                <b class="logo-title">КУДА_СХОДИТЬ</b><br>
+                <small class="logo-city"><div class="icon icon-small">location_on</div> ОМСК</small>
+            </div>
+        </a>
+        <div class="header-actions">
+            <a href="../afisha/afisha.html" class="round-btn"><div class="icon">search</div></a>
+            <a href="../profile/profile.html" class="avatar-small user-letter">А</a>
+        </div>
+    </header>
+
+    <section class="card">
+        <div class="profile-head">
+            <div class="avatar-big user-letter">А</div>
+            <div>
+                <div class="profile-name"><b class="user-name">Алексей Смирнов</b> <div class="icon orange">verified</div></div>
+                <p class="muted">@omsk_alex</p>
+                <div class="muted"><div class="icon icon-small">near_me</div> <b class="plain">Омск · <b class="user-district plain">Центр</b></b></div>
+            </div>
+        </div>
+        <div class="stats">
+            <div><b class="link plans-count">14</b><small>В планах</small></div>
+            <div><b>28</b><small>Посещено</small></div>
+            <div><b>6</b><small>Друзей</small></div>
+        </div>
+        <div class="row">
+            <button class="btn btn-wide open-edit"><div class="icon">edit</div> Редактировать профиль</button>
+            <button class="round-btn share-btn"><div class="icon orange">share</div></button>
+        </div>
+    </section>
+
+    <h2 class="section-title">
+        <b><div class="icon">confirmation_number</div>Мой ближайший билет</b>
+        <b class="badge-active">АКТИВЕН</b>
+    </h2>
+    <section class="card">
+        <div class="ticket-image">
+            <b class="ticket-label">КИНО НА ТРАВЕ</b>
+            <div>
+                <p class="muted ticket-place">Сквер им. Ф.Э. Дзержинского</p>
+                <p class="ticket-title">«Полночь в Париже»</p>
+            </div>
+        </div>
+        <div class="ticket-info">
+            <div><div class="icon">calendar_month</div> 24 мая, Пт</div>
+            <div><div class="icon">schedule</div> 20:30</div>
+            <small class="muted"><div class="icon">event_seat</div> Ряд 4, место 12</small>
+        </div>
+        <button class="btn btn-accent btn-big open-qr"><div class="icon">qr_code_2</div> Показать QR-код</button>
+    </section>
+
+    <h2 class="section-title">
+        <b><div class="icon">category</div>Любимые категории</b>
+        <a href="#" class="link edit-pills">Настроить</a>
+    </h2>
+    <p class="muted pills-hint hide">Нажми на категорию, чтобы удалить её</p>
+    <div class="pills">
+        <div class="pill"><div class="icon">theaters</div> Кино на траве</div>
+        <div class="pill"><div class="icon">mood</div> Стендап</div>
+        <div class="pill"><div class="icon">palette</div> Выставки</div>
+        <div class="pill"><div class="icon">storefront</div> Крафтовые маркеты</div>
+        <div class="pill link add-pill">+ Добавить</div>
+    </div>
+
+    <h2 class="section-title">
+        <b><div class="icon">explore</div>Мой район для афиши</b>
+        <a href="#" class="link open-edit">Изменить</a>
+    </h2>
+    <section class="card">
+        <div class="list-item no-top">
+            <div class="round-btn"><div class="icon">my_location</div></div>
+            <div class="list-item-text"><b class="plain user-district">Центр</b> Омска
+                <small>Любинский проспект, набережная Тухачевского</small>
+            </div>
+            <button class="round-btn round-btn-accent open-edit"><div class="icon">tune</div></button>
+        </div>
+        <div class="map">
+            <div class="map-circle"><div class="icon">location_on</div></div>
+        </div>
+        <p class="muted map-caption">Охват: Театральная пл. — Зелёный остров</p>
+    </section>
+
+    <h2 class="section-title">
+        <b><div class="icon">group</div>Активность друзей</b>
+        <small class="muted">Сегодня</small>
+    </h2>
+    <section class="card list-item">
+        <div class="list-item-text friends-text">
+            <b>Лера</b> и <b>Артём</b> идут на <b class="link friends-event">Инди-концерт на крыше бара</b>
+            <small>Сегодня, 21:00 · Бар «Свои»</small>
+        </div>
+        <button class="btn btn-accent btn-small go-btn">Тоже иду</button>
+    </section>
+
+    <h2 class="section-title">
+        <b><div class="icon">tune</div>Настройки приложения</b>
+    </h2>
+    <section class="card">
+        <div class="list-item">
+            <div class="icon">dark_mode</div>
+            <div class="list-item-text">Оформление<small class="setting-text">Тёмная тема включена</small></div>
+            <div class="switch" data-setting="theme" data-on="Тёмная тема включена" data-off="Тёмная тема выключена"><div class="knob"></div></div>
+        </div>
+        <div class="list-item">
+            <div class="icon">notifications_active</div>
+            <div class="list-item-text">Напоминания<small class="setting-text">За 2 часа до начала событий</small></div>
+            <div class="switch" data-setting="reminders" data-on="За 2 часа до начала событий" data-off="Напоминания выключены"><div class="knob"></div></div>
+        </div>
+        <div class="list-item">
+            <div class="icon">sync_alt</div>
+            <div class="list-item-text">Синхронизация<small>Яндекс Календарь / Google</small></div>
+            <b class="link sync-btn">Подключено ✓</b>
+        </div>
+    </section>
+
+    <h2 class="section-title">
+        <b><div class="icon">support_agent</div>О сервисе и поддержка</b>
+    </h2>
+    <section class="card">
+        <a href="../afisha/afisha.html" class="list-item">
+            <div class="icon">add_location_alt</div>
+            <div class="list-item-text">Предложить своё событие в Омске</div>
+            <div class="icon">arrow_forward</div>
+        </a>
+        <a href="#" class="list-item support-link">
+            <div class="icon">forum</div>
+            <div class="list-item-text">Служба заботы<small>Отвечаем за 5 минут в Telegram</small></div>
+            <div class="icon">arrow_forward</div>
+        </a>
+
+        <a href="../login/login.html" class="list-item logout logout-link">
+            <div class="icon">logout</div>
+            <div class="list-item-text">Выйти из аккаунта</div>
+            <small class="version">v2.4.1</small>
+        </a>
+    </section>
+
+</div>
+
+<nav class="bottom-nav">
+    <a href="../afisha/afisha.html"><div class="icon">event_available</div>Афиша</a>
+    <a href="../profile/profile.html" class="active"><div class="icon">person</div>Профиль</a>
+</nav>
+
+<dialog class="modal edit-modal">
+    <h2>Редактировать профиль</h2>
+    <form class="edit-form">
+        <p class="modal-label">Имя и фамилия</p>
+        <input class="modal-input" name="name" type="text" placeholder="Алексей Смирнов">
+        <p class="modal-label">Район Омска</p>
+        <input class="modal-input" name="district" type="text" placeholder="Центр">
+        <p class="error hide">Имя не может быть пустым</p>
+        <button type="submit" class="btn btn-accent btn-big">Сохранить</button>
+    </form>
+    <button class="btn btn-big close-modal">Отмена</button>
+</dialog>
+
+<dialog class="modal qr-modal">
+    <h2>«Полночь в Париже»</h2>
+    <div class="qr-box"><div class="icon qr-icon">qr_code_2</div></div>
+    <p class="muted qr-text">24 мая, 20:30 · Ряд 4, место 12<br>Покажи код на входе</p>
+    <button class="btn btn-accent btn-big close-modal">Готово</button>
+</dialog>
+
+<dialog class="modal pill-modal">
+    <h2>Новая категория</h2>
+    <form class="pill-form">
+        <input class="modal-input" name="title" type="text" placeholder="Например, Квизы">
+        <p class="error hide">Напиши название категории</p>
+        <button type="submit" class="btn btn-accent btn-big">Добавить</button>
+    </form>
+    <button class="btn btn-big close-modal">Отмена</button>
+</dialog>
+
+<div class="toast hide">Ссылка скопирована</div>
+
+<script src="profile.js"></script>
+</body>
+</html>
