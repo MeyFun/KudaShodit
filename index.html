@@ -4,105 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>КУДА_СХОДИТЬ — Омск</title>
-    <meta name="description" content="КУДА_СХОДИТЬ — афиша событий Омска. Учебный прототип мобильного приложения.">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
-    <style>
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body {
-            font-family: "Manrope", Arial, sans-serif;
-            background: #111114;
-            color: #f2f2f2;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            padding: 32px 16px 48px;
-        }
-        .app { width: 100%; max-width: 430px; }
-
-        .logo { display: flex; align-items: center; gap: 12px; margin-bottom: 32px; }
-        .logo-mark {
-            width: 44px; height: 44px; border-radius: 14px;
-            background: #f5a623; color: #1a1a1a;
-            display: flex; align-items: center; justify-content: center;
-            font-weight: 800; font-size: 20px;
-        }
-        .logo-title { font-weight: 800; letter-spacing: .04em; font-size: 15px; }
-        .logo-city { font-size: 12px; color: #8a8a92; }
-
-        h1 { font-size: 28px; line-height: 1.2; margin-bottom: 8px; }
-        h1 span { color: #f5a623; }
-        .lead { color: #8a8a92; font-size: 14px; line-height: 1.5; margin-bottom: 28px; }
-
-        .cards { display: grid; gap: 12px; }
-        .card {
-            display: flex; align-items: center; gap: 14px;
-            background: #19191d; border: 1px solid #24242a;
-            border-radius: 16px; padding: 16px;
-            color: #f2f2f2; text-decoration: none;
-            transition: border-color .15s, transform .15s, background .15s;
-        }
-        .card:hover { border-color: #f5a623; background: #1e1e23; transform: translateY(-1px); }
-        .card:active { transform: scale(.99); }
-        .card-emoji { font-size: 24px; width: 40px; text-align: center; }
-        .card-title { font-weight: 700; font-size: 15px; }
-        .card-desc { color: #8a8a92; font-size: 12px; margin-top: 2px; }
-        .card-arrow { margin-left: auto; color: #5a5a63; font-size: 18px; }
-
-        footer { margin-top: 28px; color: #5a5a63; font-size: 12px; line-height: 1.5; text-align: center; }
-        footer a { color: #8a8a92; }
-    </style>
+    <meta http-equiv="refresh" content="0; url=afisha/afisha.html">
+    <script>location.replace("afisha/afisha.html");</script>
 </head>
 <body>
-<div class="app">
-    <header class="logo">
-        <div class="logo-mark">К</div>
-        <div>
-            <div class="logo-title">КУДА_СХОДИТЬ</div>
-            <div class="logo-city">ОМСК · афиша</div>
-        </div>
-    </header>
-
-    <h1>Куда <span>сходить</span><br>в Омске</h1>
-    <p class="lead">События, места и планы друзей на выходные. Учебный прототип мобильного приложения.</p>
-
-    <nav class="cards">
-        <a class="card" href="afisha/afisha.html">
-            <div class="card-emoji">🎟️</div>
-            <div>
-                <div class="card-title">Афиша</div>
-                <div class="card-desc">События этого уик-энда</div>
-            </div>
-            <div class="card-arrow">›</div>
-        </a>
-        <a class="card" href="login/login.html">
-            <div class="card-emoji">🔑</div>
-            <div>
-                <div class="card-title">Вход</div>
-                <div class="card-desc">Войти в аккаунт</div>
-            </div>
-            <div class="card-arrow">›</div>
-        </a>
-        <a class="card" href="register/register.html">
-            <div class="card-emoji">✨</div>
-            <div>
-                <div class="card-title">Регистрация</div>
-                <div class="card-desc">Создать аккаунт</div>
-            </div>
-            <div class="card-arrow">›</div>
-        </a>
-        <a class="card" href="profile/profile.html">
-            <div class="card-emoji">👤</div>
-            <div>
-                <div class="card-title">Профиль</div>
-                <div class="card-desc">Мои планы и подписки</div>
-            </div>
-            <div class="card-arrow">›</div>
-        </a>
-    </nav>
-
-    <footer>
-        Демо-версия · <a href="https://github.com/MeyFun/KudaShodit">исходный код на GitHub</a>
-    </footer>
-</div>
+    <a href="afisha/afisha.html">Перейти к афише</a>
 </body>
 </html>
